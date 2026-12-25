@@ -57,3 +57,14 @@ section {
         padding: 100px 0;
     }
 }
+
+/* Slider aur training cards ke beech gap */
+#carouselExample,
+.carousel {
+  margin-bottom: 40px;
+}
+
+.training-section,
+.training-cards {
+  margin-top: 40px;
+}
